@@ -374,11 +374,10 @@ once the pre-existing warnings were gone, and it has since caught a real leak
 
 ## Working method
 
-Ten branches, each merged through a pull request, with commits that explain *why*
+Seven branches, each merged through a pull request, with commits that explain *why*
 rather than restating the diff. The history is meant to be readable in order.
 
-Three bugs I introduced during this work were caught before merge and are
-documented in the commit messages that fixed them:
+Three bugs I introduced during this work were caught before merge
 
 - **A captive dependency** — a singleton holding an injected `HttpClient`, pinning
   its handler for the process lifetime. Found by re-reading my own registration.
